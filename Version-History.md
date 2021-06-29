@@ -1,4 +1,3 @@
-# Version history
 ## 1.1
 ### Bug fixes: 
 * `Fixed` App used to show champions with mastery points higher than zero. 
