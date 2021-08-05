@@ -1,5 +1,17 @@
 ## 1.2
 ### Bug fixes: 
+* `Fixed` Now app doesn't need to be restarted after ARAM games.
+
+### Changes
+* `Added` Added connection button that lets you connect to the client, and react when it's closed.
+* `Added` Now it is possible for application to work when the client is off.
+* `Added` Introducing dark theme in All Champions View.
+* `Improved` Severly increased stability. Now requests are used to communicate with the client instead of lcu_driver that caused lags.
+* `Changed` New font and slightly changed design.
+* `Coming Soon` Info about how many chests are available.
+
+## 1.2
+### Bug fixes: 
 * `Fixed` Now it is impossible to edit information about champions in the application.
 ### Changes
 * `Added` Simple menu is added as a sidebar.
