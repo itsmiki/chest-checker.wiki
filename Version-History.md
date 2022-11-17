@@ -1,3 +1,13 @@
+## 2.0
+### Bug fixes
+* `Fixed` Application no longer crashes when closing the client.
+* `Fixed` Application can be opened when client is turned of and connects automatically.
+
+### Changes
+* `Added` Completely new interface and new functions.
+* `Added` Now on Home Page current summoner and available chests are shown.
+* `Improved` Improved stability (most time-consuming functions are running on diffrent threads).
+
 ## 1.3
 ### Bug fixes: 
 * `Fixed` Now app doesn't need to be restarted after ARAM games.
